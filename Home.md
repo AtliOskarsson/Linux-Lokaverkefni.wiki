@@ -12,8 +12,8 @@ Configured a internal DNS server
 and created users on the server but could not get it to work on the client because the DNS didn't want to work
 
 ## 10/05/2020
-Set up Samba share folder
-Set up apache2 SSL certificate
-Set up mysql and phpmyadmin with IT and management accounts
-Set up Postfix and mailman mailing lists and using SquirrelMail
-Set up PurFTP so you can send files between users and server
+Set up Samba share folder <br/>
+Set up apache2 SSL certificate <br/>
+Set up mysql and phpmyadmin with IT and management accounts <br/>
+Set up Postfix and mailman mailing lists and using SquirrelMail <br/>
+Set up PurFTP so you can send files between users and server <br/>
