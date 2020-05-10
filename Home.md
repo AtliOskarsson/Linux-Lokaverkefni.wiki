@@ -4,8 +4,16 @@ Project Diary
 Setup debian server and client and the network adapters and configured the hostname to server1.atli.local.
 and started on DHCP but did not finish it.
 
-## 08/09/2020
+## 08/05/2020
 Continued work on DHCP protocol and spent 11 hours to figure it out and it
 
-## 09/09/2020
-Configured a internal DNS server
+## 09/05/2020
+Configured a internal DNS server 
+and created users on the server but could not get it to work on the client because the DNS didn't want to work
+
+## 10/05/2020
+Set up Samba share folder
+Set up apache2 SSL certificate
+Set up mysql and phpmyadmin with IT and management accounts
+Set up Postfix and mailman mailing lists and using SquirrelMail
+Set up PurFTP so you can send files between users and server
