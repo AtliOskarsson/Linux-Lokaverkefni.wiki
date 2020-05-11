@@ -8,8 +8,9 @@ and started on DHCP but did not finish it.
 Continued work on DHCP protocol and spent 11 hours to figure it out and it
 
 ## 09/05/2020
-Configured a internal DNS server 
-and created users on the server but could not get it to work on the client because the DNS didn't want to work
+Configured a internal DNS server so if client1 pings server1 if resolves the ip and vise versa.
+Could not get dynamic DNS going for client.
+and created users on the server but could not get it to work on the client.
 
 ## 10/05/2020
 Set up Samba share folder <br/>
